@@ -32,6 +32,10 @@ Users can select joke categories and the number of jokes to get, then enjoy a do
 1. Clone this repository:
    ```bash
    git clone 
-2. Run npm install in console
-3. run node index.js
+2. Run 
+   ```bash
+   npm install
+3. run 
+   ```bash
+   node index.js
 
