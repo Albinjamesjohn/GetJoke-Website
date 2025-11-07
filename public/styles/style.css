@@ -1,0 +1,105 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(27, 78, 78);
+}
+
+.title{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(5, 5, 5);
+}
+.title h1{
+    font-size: 3rem;
+    margin-bottom: 0;
+    color: chartreuse;
+}
+.title p{
+    color: white;
+}
+
+form{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items:center;
+    gap: 10px;
+    margin: 20px 20px;
+    padding-bottom: 50px;
+    padding-top: 30px;
+}
+form button{
+    width: 100px;
+    height: 40px;
+    background-color: rgb(139, 238, 241);
+    color: rgb(20, 1, 1);
+    border-radius: 5px;
+}
+
+label{
+    font-family: sans-serif;
+    font-size: 1rem;
+}
+
+
+.joke{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(119, 10, 10);
+    min-height: 40vh;
+    margin: 30px;
+    border-radius: 10px;
+}
+.joke p{
+    color: white;
+    margin: 20px 20px;
+    padding: 40px 40px;
+    font-size: 1.2rem;
+}
+
+/* -----------------FOOTER---------------------------- */
+
+footer{
+    clear: both;
+    justify-content: center;
+    background-color: #65abc0;
+    font-family:'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+
+}
+
+.foot1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:30px;
+    color:rgb(81, 23, 23);
+ 
+}
+.foot1 a{
+    text-decoration: none;
+    color: rgb(81, 23, 23);
+}
+
+.foot2{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+
+}
+
+.foot3{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: #042c3d;
+    color: white;
+}

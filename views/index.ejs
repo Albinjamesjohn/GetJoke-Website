@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getjocks</title>
+    <link rel = "stylesheet"  href="/styles/style.css">
+</head>
+<body>
+    <div class="title">
+        <h1>GETjOCKS</h1>
+        <p>Select your area and get a jock instantly</p>
+    </div>
+    
+    <!-- buttons for selecting jock area -->
+    <form action="/getjock"  method="post">
+        <button type="submit" name="area" value="Any">Random</button>
+        <button type="submit" name="area" value="Misc">Miscellaneous</button>
+        <button type="submit" name="area" value="Programming">Programming</button>
+        <button type="submit" name="area" value="Dark">Dark</button>
+        <button type="submit" name="area" value="Pun">Pun</button>
+        
+        <label  for="number">Number of jokes:</label>
+        <select name="numbers" id="number">
+            <option value="1" <%= selectedNumber=="1" ? "selected":"" %>>1</option>
+            <option value="2" <%= selectedNumber=="2" ? "selected":"" %>>2</option>
+            <option value="3" <%= selectedNumber=="3" ? "selected":"" %>>3</option>
+        </select>
+        
+
+    </form>
+
+    <!-- the jock will display here -->
+    <div class="joke">
+        <p> <%= content %></p>
+    </div>
+    
+</body>
+</html>
+
+<%- include("partials/footer.ejs") %>
